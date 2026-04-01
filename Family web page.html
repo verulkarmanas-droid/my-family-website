@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Family</title>
+    <style>
+.family-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.tree {
+    text-align: center;
+}
+
+.level {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    position: relative;
+}
+
+.member {
+    margin: 0 30px;
+    text-align: center;
+}
+
+.member img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #1abc9c;
+}
+
+.member p {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* LINE BETWEEN LEVELS */
+.line {
+    width: 2px;
+    height: 40px;
+    background: #333;
+    margin: auto;
+}
+
+/* HORIZONTAL LINE */
+.level::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    width: 50%;
+    height: 2px;
+    background: #333;
+}
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #34495e;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background: #1abc9c;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        img {
+            width: 180px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Family 👨‍👩‍👦‍👦 Website</h1>
+    <p>Created by Manas Verulkar</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#history">History</a>
+    <a href="#members">Members</a>
+    <a href="#tree">Family Tree</a>
+    <a href="#festival">Festivals</a>
+    <a href="#food">Food</a>
+    <a href="#achievements">Achievements</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="card">
+        <h2>Information About My Family</h2>
+        <p>My family is very supportive and loving. We live in Maharashtra and we believe in helping each other and celebrating traditions together. Every member of my family has different hobbies and interests but we always spend quality time together</p>
+    </div>
+</section>
+
+<!-- HISTORY -->
+<section id="history">
+    <div class="card">
+        <h2>Family History</h2>
+        <p>Our family originally belongs to a small village in Maharashtra. My grandparents worked very hard to build a better future for the next generation. Later our family moved to the city for education and job opportunities. Today we continue to follow our traditions while also focusing on education and progress.</p>
+    </div>
+</section>
+
+<!-- MEMBERS -->
+<section id="members">
+    <div class="card">
+        <h2>Family Members</h2>
+
+<div class="family-container">
+
+<div class="member">
+<img src="father.jpeg">
+<h3>Father</h3>
+<p>Name: Mukund Madhukar Verulkar </p>
+<p>Profession: Teacher</p>
+<p>Hobby: Reading news and gardening</p>
+</div>
+
+<div class="member">
+<img src="mother.jpeg">
+<h3>Mother</h3>
+<p>Name: Sunita Mukund Verulkar</p>
+<p>Profession: Teacher</p>
+<p>Hobby: Cooking </p>
+</div>
+
+<div class="member">
+<img src="me.jpeg">
+<h3>Me</h3>
+<p>Name: Manas Mukund Verulkar</p>
+<p>Student</p>
+<p>Hobby: Drawing </p>
+</div>
+
+<div class="member">
+<img src="brother.jpeg">
+<h3>Brother</h3>
+<p>Name: Kunal Mukund Verulkar</p>
+<p>Profession: Sales Executive</p>
+<p>Hobby: Skating </p>
+
+    </div>
+</section>
+
+<section id="tree">
+    <div class="card">
+        <h2 style="text-align:center;">🌳 Family Tree</h2>
+
+        <div class="tree">
+
+            <!-- Grandparents -->
+            <div class="level">
+                <div class="member">
+                    <img src="grandfather.jpeg">
+                    <p>Grandfather</p>
+                    <p>Madhukar Tulshiram Verulkar</p>
+                </div>
+
+                <div class="member">
+                    <img src="grandmother.jpeg">
+                    <p>Grandmother</p>
+                    <p>Rajni Madhukar Verulkar</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <!-- Parents -->
+            <div class="level">
+                <div class="member">
+                    <img src="father.jpeg">
+                    <p>Father</p>
+                    <p>Mukund Madhukar Verulkar</p>
+                </div>
+
+                <div class="member">
+                    <img src="mother.jpeg">
+                    <p>Mother</p>
+                    <p>Sunita Mukund Verulkar</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <!-- Children -->
+            <div class="level">
+                <div class="member">
+                    <img src="me.jpeg">
+                    <p>Manas(Me)</p>
+                    <p>Manas Mukund Verulkar</p>
+                </div>
+
+                <div class="member">
+                    <img src="brother.jpeg">
+                    <p>Brother</p>
+                    <p>Kunal Mukund Verulkar</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FESTIVALS -->
+<section id="festival">
+    <div class="card">
+        <h2>Festivals We Celebrate</h2>
+<ul>
+<li>Diwali – decorating home and lighting diyas</li>
+<li>Ganesh Chaturthi – bringing Ganpati idol at home</li>
+<li>Holi – playing colors with relatives and friends</li>
+<li>Makar Sankranti – flying kites and eating tilgul</li>
+</ul>
+    </div>
+</section>
+
+<!-- FOOD -->
+<section id="food">
+   <div class="card">
+<h2>Favourite Family Foods</h2>
+<ul>
+<li>Puran Poli</li>
+<li>Modak</li>
+<li>Biryani</li>
+<li>Pav Bhaji</li>
+<li>Homemade sweets during festivals</li>
+</ul>
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+    <div class="card">
+<h2>Proud Moments & Achievements</h2>
+<ul>
+<li>My father received appreciation at his workplace</li>
+<li>My sibling won a school competition</li>
+<li>I secured good marks in my exams</li>
+</ul>
+</div>
+</section>
+
+<footer>
+    <p>© 2026 My Family Webpage</p>
+</footer>
+
+</body>
+</html>
